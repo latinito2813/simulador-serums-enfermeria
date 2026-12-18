@@ -1,0 +1,1302 @@
+[
+  {
+    "block": "Salud Pública",
+    "topic": "Epidemiología",
+    "question": "Clasificar casos por persona, lugar y tiempo corresponde a:",
+    "options": [
+      "Análisis descriptivo",
+      "Ensayo clínico",
+      "Auditoría financiera",
+      "Estudio fenomenológico"
+    ],
+    "answer": 0,
+    "explanation": "La epidemiología descriptiva caracteriza eventos por persona, lugar y tiempo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Epidemiología",
+    "question": "Los casos nuevos de una enfermedad durante un periodo miden:",
+    "options": [
+      "Prevalencia",
+      "Incidencia",
+      "Letalidad",
+      "Mortalidad proporcional"
+    ],
+    "answer": 1,
+    "explanation": "La incidencia cuantifica casos nuevos en un periodo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Epidemiología",
+    "question": "La proporción de personas que presentan una enfermedad en una fecha determinada es:",
+    "options": [
+      "Incidencia acumulada",
+      "Prevalencia puntual",
+      "Riesgo relativo",
+      "Tasa de ataque"
+    ],
+    "answer": 1,
+    "explanation": "La prevalencia puntual cuenta casos existentes en un momento definido."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Pruebas diagnósticas",
+    "question": "La sensibilidad de una prueba es su capacidad para:",
+    "options": [
+      "Identificar correctamente a los enfermos",
+      "Identificar correctamente a los sanos",
+      "Predecir el pronóstico",
+      "Medir gravedad"
+    ],
+    "answer": 0,
+    "explanation": "La sensibilidad es la proporción de enfermos con resultado positivo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Pruebas diagnósticas",
+    "question": "La especificidad de una prueba es su capacidad para:",
+    "options": [
+      "Detectar todos los casos nuevos",
+      "Identificar correctamente a quienes no tienen la enfermedad",
+      "Medir incidencia",
+      "Predecir complicaciones"
+    ],
+    "answer": 1,
+    "explanation": "La especificidad es la proporción de personas sin enfermedad con resultado negativo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Prevención",
+    "question": "La vacunación de una persona sana para evitar una enfermedad es prevención:",
+    "options": [
+      "Primaria",
+      "Secundaria",
+      "Terciaria",
+      "Cuaternaria"
+    ],
+    "answer": 0,
+    "explanation": "La vacunación es protección específica y corresponde a prevención primaria."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Prevención",
+    "question": "El tamizaje para detectar hipertensión en personas asintomáticas es prevención:",
+    "options": [
+      "Primaria",
+      "Secundaria",
+      "Terciaria",
+      "Cuaternaria"
+    ],
+    "answer": 1,
+    "explanation": "El tamizaje y la detección precoz corresponden a prevención secundaria."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Prevención",
+    "question": "La rehabilitación para reducir secuelas después de un accidente cerebrovascular es prevención:",
+    "options": [
+      "Primaria",
+      "Secundaria",
+      "Terciaria",
+      "Primordial"
+    ],
+    "answer": 2,
+    "explanation": "La prevención terciaria limita discapacidad y complicaciones."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Vigilancia",
+    "question": "La vigilancia epidemiológica busca principalmente:",
+    "options": [
+      "Recoger, analizar e interpretar datos para orientar acciones",
+      "Reemplazar la evaluación clínica",
+      "Administrar solo el presupuesto",
+      "Registrar únicamente defunciones"
+    ],
+    "answer": 0,
+    "explanation": "La vigilancia aporta información para prevenir y controlar eventos de salud."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Brotes",
+    "question": "Los casos por encima de lo esperado en una comunidad y periodo constituyen:",
+    "options": [
+      "Endemia",
+      "Brote",
+      "Erradicación",
+      "Inmunidad"
+    ],
+    "answer": 1,
+    "explanation": "Un brote es un aumento de casos sobre lo esperado en un lugar y periodo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Participación",
+    "question": "Cuando la población interviene en identificar problemas y priorizar soluciones se fortalece:",
+    "options": [
+      "Participación comunitaria",
+      "Atención fragmentada",
+      "Centralización",
+      "Hospitalización"
+    ],
+    "answer": 0,
+    "explanation": "La comunidad participa en decisiones y acciones sobre su salud."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Determinantes",
+    "question": "No acudir al centro por no poder pagar el transporte es una barrera:",
+    "options": [
+      "Cultural",
+      "Económica",
+      "Administrativa",
+      "Lingüística"
+    ],
+    "answer": 1,
+    "explanation": "La falta de recursos para trasladarse es una barrera económica."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Demografía",
+    "question": "El cambio progresivo en natalidad, mortalidad y estructura por edades se denomina:",
+    "options": [
+      "Transición demográfica",
+      "Incidencia acumulada",
+      "Inmunización pasiva",
+      "Vigilancia centinela"
+    ],
+    "answer": 0,
+    "explanation": "La transición demográfica describe cambios de estructura y dinámica poblacional."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Historia natural",
+    "question": "La etapa previa al inicio de cambios patológicos, donde interactúan agente, huésped y ambiente, es:",
+    "options": [
+      "Prepatogénica",
+      "Patogénica clínica",
+      "De secuelas",
+      "De rehabilitación"
+    ],
+    "answer": 0,
+    "explanation": "El periodo prepatogénico antecede al inicio de la enfermedad."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Riesgo",
+    "question": "Comparar incidencia entre personas expuestas y no expuestas permite estimar:",
+    "options": [
+      "Riesgo relativo",
+      "Mediana",
+      "Moda",
+      "Desviación estándar"
+    ],
+    "answer": 0,
+    "explanation": "El riesgo relativo compara el riesgo entre expuestos y no expuestos."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Bioestadística",
+    "question": "El valor central de un conjunto de datos ordenados es la:",
+    "options": [
+      "Media",
+      "Mediana",
+      "Varianza",
+      "Desviación estándar"
+    ],
+    "answer": 1,
+    "explanation": "La mediana divide los datos ordenados en dos mitades."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Promoción",
+    "question": "La coordinación entre municipio, escuela y centro de salud para mejorar alimentación es acción:",
+    "options": [
+      "Intersectorial",
+      "Exclusivamente clínica",
+      "Hospitalaria",
+      "Farmacológica"
+    ],
+    "answer": 0,
+    "explanation": "La acción intersectorial articula sectores para actuar sobre determinantes."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Salud ambiental",
+    "question": "El agua segura y saneamiento adecuado actúan sobre determinantes:",
+    "options": [
+      "Ambientales",
+      "Genéticos",
+      "Hereditarios",
+      "Exclusivamente laborales"
+    ],
+    "answer": 0,
+    "explanation": "El agua y saneamiento son determinantes ambientales."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Salud ocupacional",
+    "question": "Identificar riesgos biológicos, químicos, físicos y ergonómicos del personal corresponde a:",
+    "options": [
+      "Salud ocupacional",
+      "Demografía",
+      "Salud escolar",
+      "Rehabilitación"
+    ],
+    "answer": 0,
+    "explanation": "La salud ocupacional previene daños relacionados con el trabajo."
+  },
+  {
+    "block": "Salud Pública",
+    "topic": "Gestión del riesgo",
+    "question": "Analizar amenazas, vulnerabilidades y capacidades comunitarias forma parte de:",
+    "options": [
+      "Gestión del riesgo de desastres",
+      "Auditoría clínica",
+      "Cálculo de prevalencia",
+      "Investigación cualitativa"
+    ],
+    "answer": 0,
+    "explanation": "La gestión del riesgo identifica amenazas y vulnerabilidades para reducir daños."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "APS",
+    "question": "Un modelo que prioriza acceso, continuidad, integralidad y participación comunitaria se orienta por:",
+    "options": [
+      "Atención primaria de salud",
+      "Atención solo hospitalaria",
+      "Atención fragmentada",
+      "Hospitalización prolongada"
+    ],
+    "answer": 0,
+    "explanation": "La APS organiza cuidados accesibles e integrales con participación comunitaria."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Proceso de enfermería",
+    "question": "La primera etapa del proceso de atención de enfermería es:",
+    "options": [
+      "Diagnóstico",
+      "Valoración",
+      "Planificación",
+      "Evaluación"
+    ],
+    "answer": 1,
+    "explanation": "La valoración recoge datos para identificar necesidades."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Proceso de enfermería",
+    "question": "Luego de recopilar datos, identificar respuestas humanas corresponde a la etapa de:",
+    "options": [
+      "Diagnóstico",
+      "Ejecución",
+      "Evaluación",
+      "Alta"
+    ],
+    "answer": 0,
+    "explanation": "El diagnóstico interpreta los datos obtenidos en la valoración."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "CRED",
+    "question": "El control CRED permite vigilar principalmente:",
+    "options": [
+      "Crecimiento y desarrollo",
+      "Solo peso",
+      "Solo agudeza visual",
+      "Rendimiento escolar"
+    ],
+    "answer": 0,
+    "explanation": "CRED vigila crecimiento y desarrollo y detecta alteraciones."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "CRED",
+    "question": "Si un niño muestra desviación de su curva de crecimiento, corresponde:",
+    "options": [
+      "Ignorar el hallazgo",
+      "Evaluar, identificar causas y dar seguimiento",
+      "Esperar un año",
+      "Indicar suplementos sin evaluación"
+    ],
+    "answer": 1,
+    "explanation": "La desviación exige valoración, identificación de causas y seguimiento."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Inmunizaciones",
+    "question": "La finalidad de la cadena de frío es:",
+    "options": [
+      "Conservar potencia y calidad de vacunas",
+      "Cambiar vía de administración",
+      "Aumentar dosis",
+      "Evitar registros"
+    ],
+    "answer": 0,
+    "explanation": "La cadena de frío mantiene condiciones de conservación recomendadas."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Inmunizaciones",
+    "question": "Antes de administrar una vacuna se debe verificar:",
+    "options": [
+      "Identidad, vacuna, dosis, vía, fecha y conservación",
+      "Solo color del frasco",
+      "Únicamente el lote",
+      "Edad del acompañante"
+    ],
+    "answer": 0,
+    "explanation": "La verificación sistemática previene errores de vacunación."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "ESAVI",
+    "question": "Ante un ESAVI, el personal debe:",
+    "options": [
+      "Ignorarlo si parece leve",
+      "Evaluar, atender y notificar según norma",
+      "Afirmar causalidad automáticamente",
+      "Suspender toda vacunación"
+    ],
+    "answer": 1,
+    "explanation": "Los ESAVI requieren evaluación, atención y notificación; la temporalidad no prueba causalidad."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Anemia",
+    "question": "La prevención de anemia infantil debe integrar suplementación indicada con:",
+    "options": [
+      "Consejería alimentaria y seguimiento",
+      "Suspensión de controles",
+      "Restricción de alimentos con hierro",
+      "Antibióticos preventivos"
+    ],
+    "answer": 0,
+    "explanation": "La prevención incluye suplementación según norma, alimentación y seguimiento."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Nutrición",
+    "question": "¿Qué nutriente favorece la absorción del hierro no hemo de origen vegetal?",
+    "options": [
+      "Vitamina C",
+      "Vitamina D",
+      "Vitamina K",
+      "Sodio"
+    ],
+    "answer": 0,
+    "explanation": "La vitamina C mejora la absorción del hierro no hemo."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Tuberculosis",
+    "question": "Ante tos persistente y síntomas compatibles con tuberculosis corresponde:",
+    "options": [
+      "Evaluación y pruebas según norma",
+      "Dar alta sin evaluación",
+      "Solo vitaminas",
+      "Esperar hemoptisis"
+    ],
+    "answer": 0,
+    "explanation": "La sospecha de TB requiere evaluación y diagnóstico oportunos."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Tuberculosis",
+    "question": "La ventilación y etiqueta respiratoria en TB buscan:",
+    "options": [
+      "Reducir transmisión aérea",
+      "Aumentar resistencia bacteriana",
+      "Reemplazar tratamiento",
+      "Evitar seguimiento"
+    ],
+    "answer": 0,
+    "explanation": "Son medidas de control de infecciones para reducir transmisión."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "VIH",
+    "question": "La consejería y prueba de VIH deben respetar:",
+    "options": [
+      "Confidencialidad y consentimiento informado",
+      "Divulgación sin permiso",
+      "Prueba obligatoria sin explicación",
+      "Publicación de resultados"
+    ],
+    "answer": 0,
+    "explanation": "La prueba respeta autonomía, consentimiento y confidencialidad."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "ITS",
+    "question": "El manejo integral de una ITS incluye tratamiento y:",
+    "options": [
+      "Consejería, evaluación de parejas y seguimiento",
+      "Evitar orientación",
+      "Suspender controles",
+      "Automedicación de contactos"
+    ],
+    "answer": 0,
+    "explanation": "La atención incluye consejería, evaluación de parejas y seguimiento."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Salud sexual",
+    "question": "La atención en salud sexual y reproductiva debe ser:",
+    "options": [
+      "Respetuosa, confidencial y basada en derechos",
+      "Discriminatoria",
+      "Moralizante",
+      "Con información incompleta"
+    ],
+    "answer": 0,
+    "explanation": "La atención respeta dignidad, privacidad y decisiones informadas."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Salud mental",
+    "question": "Una persona manifiesta ideas de hacerse daño. La prioridad es:",
+    "options": [
+      "Evaluar riesgo y activar atención correspondiente",
+      "Dejarla sola",
+      "Minimizar lo expresado",
+      "Citarla en seis meses"
+    ],
+    "answer": 0,
+    "explanation": "La posible conducta suicida exige evaluación inmediata y medidas de seguridad."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Salud mental",
+    "question": "El modelo comunitario de salud mental prioriza:",
+    "options": [
+      "Atención cercana, recuperación e inclusión",
+      "Hospitalización como única respuesta",
+      "Separación permanente",
+      "Atención solo farmacológica"
+    ],
+    "answer": 0,
+    "explanation": "El enfoque comunitario promueve continuidad, recuperación e inclusión."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Adulto mayor",
+    "question": "La valoración integral del adulto mayor considera:",
+    "options": [
+      "Funcionalidad, cognición, estado afectivo y entorno",
+      "Solo peso y talla",
+      "Solo presión arterial",
+      "Solo cirugías previas"
+    ],
+    "answer": 0,
+    "explanation": "La valoración integral abarca dimensiones físicas, mentales, funcionales y sociales."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Diabetes",
+    "question": "La educación para cuidado de los pies en diabetes busca:",
+    "options": [
+      "Prevenir lesiones y detectar complicaciones tempranas",
+      "Sustituir control glucémico",
+      "Eliminar controles",
+      "Evitar actividad física"
+    ],
+    "answer": 0,
+    "explanation": "La inspección y cuidado de pies ayuda a prevenir úlceras."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Dengue",
+    "question": "En una comunidad con dengue, una medida preventiva clave es:",
+    "options": [
+      "Eliminar criaderos y evitar picaduras",
+      "Almacenar agua destapada",
+      "Antibióticos preventivos",
+      "No notificar febriles"
+    ],
+    "answer": 0,
+    "explanation": "El control vectorial elimina criaderos y reduce exposición a picaduras."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Zoonosis",
+    "question": "Ante mordedura de animal con sospecha de rabia, la conducta inicial es:",
+    "options": [
+      "Lavar herida y acudir para evaluación y profilaxis",
+      "Cerrar herida sin lavar",
+      "Esperar síntomas",
+      "Usar remedios caseros"
+    ],
+    "answer": 0,
+    "explanation": "El lavado inmediato y la evaluación para profilaxis posexposición son esenciales."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Bioseguridad",
+    "question": "La higiene de manos busca principalmente:",
+    "options": [
+      "Prevenir transmisión de microorganismos",
+      "Reemplazar esterilización",
+      "Evitar todo uso de guantes",
+      "Reducir registros"
+    ],
+    "answer": 0,
+    "explanation": "La higiene de manos es central para prevenir infecciones."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Bioseguridad",
+    "question": "Respecto a guantes, es correcto afirmar que:",
+    "options": [
+      "No sustituyen higiene de manos y se cambian entre pacientes",
+      "Sustituyen lavado de manos",
+      "Se usan sin considerar riesgo",
+      "Se reutilizan entre pacientes"
+    ],
+    "answer": 0,
+    "explanation": "Los guantes se indican según riesgo y no reemplazan la higiene de manos."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Salud bucal",
+    "question": "Una recomendación preventiva adecuada de higiene bucal es:",
+    "options": [
+      "Cepillado regular y limpieza interdental",
+      "Cepillado solo con dolor",
+      "Evitar hilo dental",
+      "Antibióticos preventivos"
+    ],
+    "answer": 0,
+    "explanation": "La higiene regular ayuda a prevenir caries y enfermedad periodontal."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Emergencias",
+    "question": "Ante una persona inconsciente, la actuación inicial debe priorizar:",
+    "options": [
+      "Seguridad, evaluación primaria y activación de ayuda",
+      "Líquidos por boca",
+      "Dejarla sentada",
+      "Anamnesis extensa antes de evaluar"
+    ],
+    "answer": 0,
+    "explanation": "La atención inicial prioriza seguridad, evaluación primaria y activación de ayuda."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Atención prenatal",
+    "question": "La atención prenatal debe incluir orientación sobre:",
+    "options": [
+      "Signos de alarma y controles",
+      "Solo peso materno",
+      "Suspender vacunas indicadas",
+      "No identificar riesgos"
+    ],
+    "answer": 0,
+    "explanation": "El control prenatal detecta riesgos y reconoce signos de alarma."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Puerperio",
+    "question": "Fiebre, sangrado abundante o dolor intenso en el puerperio son:",
+    "options": [
+      "Signos de alarma que requieren evaluación inmediata",
+      "Cambios siempre normales",
+      "Síntomas que no se registran",
+      "Motivo para no evaluar"
+    ],
+    "answer": 0,
+    "explanation": "Pueden indicar complicaciones y requieren atención inmediata."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Hipertensión",
+    "question": "El cuidado integral en hipertensión debe incluir:",
+    "options": [
+      "Adherencia, estilos de vida y control periódico",
+      "Suspender medicación al mejorar una cifra",
+      "Evitar seguimiento",
+      "Automedicación"
+    ],
+    "answer": 0,
+    "explanation": "El control requiere seguimiento y adherencia al tratamiento indicado."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Cáncer",
+    "question": "El tamizaje de cáncer debe realizarse:",
+    "options": [
+      "Según edad, riesgo y normativa vigente",
+      "Con radiografía de tórax para todos",
+      "Con antibióticos",
+      "Solo hemograma"
+    ],
+    "answer": 0,
+    "explanation": "Pruebas y edades dependen del cáncer y de recomendaciones vigentes."
+  },
+  {
+    "block": "Cuidado Integral de Salud",
+    "topic": "Emergencias",
+    "question": "En una persona con dificultad respiratoria grave, la prioridad es:",
+    "options": [
+      "Evaluar ABC, signos de gravedad y activar atención urgente",
+      "Ofrecer alimentos",
+      "Dejarla caminar",
+      "Esperar a que se resuelva"
+    ],
+    "answer": 0,
+    "explanation": "La valoración inicial prioriza vía aérea, respiración, circulación y atención oportuna."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Bioética",
+    "question": "Respetar la decisión informada de un paciente competente corresponde a:",
+    "options": [
+      "Autonomía",
+      "Beneficencia",
+      "Justicia",
+      "No maleficencia"
+    ],
+    "answer": 0,
+    "explanation": "La autonomía reconoce el derecho a decidir con información suficiente."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Bioética",
+    "question": "Buscar el mayor beneficio clínico para el paciente corresponde a:",
+    "options": [
+      "Beneficencia",
+      "Autonomía",
+      "Confidencialidad",
+      "Fidelidad administrativa"
+    ],
+    "answer": 0,
+    "explanation": "La beneficencia orienta a promover el bienestar del paciente."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Bioética",
+    "question": "Evitar causar daño innecesario corresponde a:",
+    "options": [
+      "No maleficencia",
+      "Justicia",
+      "Autonomía",
+      "Veracidad"
+    ],
+    "answer": 0,
+    "explanation": "La no maleficencia exige evitar o minimizar daños previsibles."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Confidencialidad",
+    "question": "Compartir el diagnóstico en un grupo no autorizado vulnera:",
+    "options": [
+      "Confidencialidad",
+      "Beneficencia",
+      "Accesibilidad",
+      "Participación social"
+    ],
+    "answer": 0,
+    "explanation": "La información clínica es confidencial y solo se comparte con autorizados."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Consentimiento",
+    "question": "Explicar beneficios, riesgos y alternativas y verificar comprensión permite obtener:",
+    "options": [
+      "Consentimiento informado",
+      "Consentimiento tácito universal",
+      "Secreto profesional",
+      "Auditoría"
+    ],
+    "answer": 0,
+    "explanation": "El consentimiento requiere información comprensible y decisión voluntaria."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Derechos",
+    "question": "Atender sin discriminar por origen, idioma o condición económica aplica:",
+    "options": [
+      "Equidad y derechos humanos",
+      "Etnocentrismo",
+      "Estigmatización",
+      "Asimilación forzada"
+    ],
+    "answer": 0,
+    "explanation": "La equidad exige trato digno y no discriminatorio."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Interculturalidad",
+    "question": "Una usuaria prefiere comunicarse en su lengua originaria. Se debe:",
+    "options": [
+      "Facilitar interpretación y comunicación pertinente",
+      "Exigir español",
+      "Negar atención",
+      "Pedir a cualquier acompañante traducir datos sensibles"
+    ],
+    "answer": 0,
+    "explanation": "Se facilita la comprensión respetando lengua y privacidad."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Interculturalidad",
+    "question": "Dialogar sobre prácticas culturales y su compatibilidad con la seguridad refleja:",
+    "options": [
+      "Enfoque intercultural",
+      "Etnocentrismo",
+      "Discriminación",
+      "Imposición cultural"
+    ],
+    "answer": 0,
+    "explanation": "El enfoque intercultural promueve diálogo respetuoso y atención segura."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Ética pública",
+    "question": "Solicitar dinero para agilizar una atención gratuita constituye:",
+    "options": [
+      "Conducta corrupta",
+      "Participación social",
+      "Consentimiento informado",
+      "Auditoría"
+    ],
+    "answer": 0,
+    "explanation": "Solicitar un pago indebido por una función pública es corrupción."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Conflicto de interés",
+    "question": "Favorecer a un proveedor por recibir un beneficio personal constituye:",
+    "options": [
+      "Conflicto de interés",
+      "Autonomía del paciente",
+      "Interculturalidad",
+      "Continuidad"
+    ],
+    "answer": 0,
+    "explanation": "El interés privado compromete el deber profesional o institucional."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Investigación ética",
+    "question": "Antes de incluir personas en investigación se debe garantizar:",
+    "options": [
+      "Consentimiento y revisión ética cuando corresponda",
+      "Solo autorización del investigador",
+      "Publicación de nombres",
+      "Pago obligatorio"
+    ],
+    "answer": 0,
+    "explanation": "La investigación debe proteger derechos y tener revisión ética aplicable."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Justicia",
+    "question": "Distribuir recursos con criterios transparentes y necesidades responde a:",
+    "options": [
+      "Justicia",
+      "Paternalismo",
+      "Etnocentrismo",
+      "Secreto profesional"
+    ],
+    "answer": 0,
+    "explanation": "La justicia orienta una distribución equitativa y transparente."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Seguridad del paciente",
+    "question": "Al detectar un error propio que afectó la atención, el profesional debe:",
+    "options": [
+      "Comunicarlo, atender el daño y seguir el procedimiento",
+      "Ocultarlo",
+      "Alterar historia clínica",
+      "Culpar al paciente"
+    ],
+    "answer": 0,
+    "explanation": "La seguridad requiere reportar y gestionar los errores."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Diversidad",
+    "question": "Considerar que una cultura es superior a las demás se denomina:",
+    "options": [
+      "Etnocentrismo",
+      "Inclusión",
+      "Interculturalidad",
+      "Pluralismo"
+    ],
+    "answer": 0,
+    "explanation": "El etnocentrismo considera superior a la propia cultura."
+  },
+  {
+    "block": "Ética e Interculturalidad",
+    "topic": "Atención humanizada",
+    "question": "Escuchar, explicar procedimientos y respetar intimidad promueve:",
+    "options": [
+      "Atención humanizada",
+      "Atención fragmentada",
+      "Discriminación",
+      "Control administrativo"
+    ],
+    "answer": 0,
+    "explanation": "La atención humanizada reconoce dignidad, necesidades y preferencias."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Método científico",
+    "question": "El punto de partida de una investigación científica es:",
+    "options": [
+      "Planteamiento del problema",
+      "Publicación",
+      "Discusión",
+      "Conclusiones"
+    ],
+    "answer": 0,
+    "explanation": "La investigación parte de un problema delimitado y una pregunta investigable."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Enfoque",
+    "question": "Analizar asociación entre variables mediante datos numéricos corresponde al enfoque:",
+    "options": [
+      "Cuantitativo",
+      "Cualitativo",
+      "Etnográfico",
+      "Narrativo"
+    ],
+    "answer": 0,
+    "explanation": "El enfoque cuantitativo utiliza mediciones y análisis numérico."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Enfoque",
+    "question": "Entrevistas en profundidad para explorar experiencias corresponden al enfoque:",
+    "options": [
+      "Cualitativo",
+      "Cuantitativo",
+      "Experimental",
+      "Ecológico"
+    ],
+    "answer": 0,
+    "explanation": "El enfoque cualitativo explora significados, percepciones y experiencias."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Diseños",
+    "question": "Medir exposición y desenlace en un único momento corresponde a estudio:",
+    "options": [
+      "Transversal",
+      "Cohorte prospectiva",
+      "Ensayo clínico",
+      "Casos y controles"
+    ],
+    "answer": 0,
+    "explanation": "El transversal mide variables en un momento o periodo definido."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Diseños",
+    "question": "Seleccionar personas con y sin enfermedad y estudiar exposición previa corresponde a:",
+    "options": [
+      "Casos y controles",
+      "Cohorte",
+      "Ensayo comunitario",
+      "Serie temporal"
+    ],
+    "answer": 0,
+    "explanation": "Casos y controles parten del desenlace y comparan exposiciones previas."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Diseños",
+    "question": "Seguir personas expuestas y no expuestas para observar casos nuevos corresponde a:",
+    "options": [
+      "Cohorte",
+      "Transversal",
+      "Ecológico",
+      "Serie de casos"
+    ],
+    "answer": 0,
+    "explanation": "La cohorte sigue grupos definidos por exposición y observa desenlaces."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Diseño experimental",
+    "question": "Asignar aleatoriamente participantes a intervención o control describe:",
+    "options": [
+      "Ensayo aleatorizado",
+      "Estudio transversal",
+      "Estudio ecológico",
+      "Reporte de caso"
+    ],
+    "answer": 0,
+    "explanation": "La asignación aleatoria es característica de ensayos controlados aleatorizados."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Variables",
+    "question": "La variable que representa el resultado que se desea explicar es:",
+    "options": [
+      "Dependiente",
+      "Independiente",
+      "De confusión siempre",
+      "De control exclusivamente"
+    ],
+    "answer": 0,
+    "explanation": "La variable dependiente representa el desenlace o resultado."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Muestreo",
+    "question": "Cuando la selección es aleatoria y cada unidad tiene probabilidad conocida, el muestreo es:",
+    "options": [
+      "Probabilístico",
+      "Por conveniencia",
+      "Intencional",
+      "Bola de nieve"
+    ],
+    "answer": 0,
+    "explanation": "El muestreo probabilístico utiliza mecanismos aleatorios."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Muestreo",
+    "question": "Seleccionar participantes disponibles por facilidad de acceso es muestreo:",
+    "options": [
+      "Por conveniencia",
+      "Aleatorio simple",
+      "Estratificado",
+      "Sistemático"
+    ],
+    "answer": 0,
+    "explanation": "La conveniencia es no probabilística y se basa en accesibilidad."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Hipótesis",
+    "question": "Una hipótesis de investigación es:",
+    "options": [
+      "Proposición comprobable sobre una relación o diferencia",
+      "Opinión imposible de evaluar",
+      "Lista de referencias",
+      "Presupuesto"
+    ],
+    "answer": 0,
+    "explanation": "La hipótesis plantea algo susceptible de contrastación."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Medición",
+    "question": "Un instrumento mide realmente el concepto que pretende medir. Esto expresa:",
+    "options": [
+      "Validez",
+      "Confiabilidad",
+      "Factibilidad",
+      "Viabilidad"
+    ],
+    "answer": 0,
+    "explanation": "La validez evalúa si se mide el constructo previsto."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Medición",
+    "question": "Un instrumento produce resultados consistentes al repetirse. Esto expresa:",
+    "options": [
+      "Confiabilidad",
+      "Validez externa",
+      "Sesgo de selección",
+      "Confusión"
+    ],
+    "answer": 0,
+    "explanation": "La confiabilidad se refiere a consistencia y reproducibilidad."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Ética",
+    "question": "Proteger datos de participantes requiere:",
+    "options": [
+      "Codificación, acceso restringido y almacenamiento seguro",
+      "Publicar identificadores",
+      "Compartir bases libremente",
+      "Usar dispositivos públicos"
+    ],
+    "answer": 0,
+    "explanation": "La confidencialidad exige proteger el acceso a los datos."
+  },
+  {
+    "block": "Investigación",
+    "topic": "Objetivos",
+    "question": "Los objetivos deben redactarse con verbos que indiquen:",
+    "options": [
+      "Acciones observables y coherentes",
+      "Opiniones personales",
+      "Resultados garantizados",
+      "Actividades ajenas al problema"
+    ],
+    "answer": 0,
+    "explanation": "Los objetivos expresan lo que el estudio pretende lograr."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Organización",
+    "question": "La categorización de establecimientos considera principalmente:",
+    "options": [
+      "Nivel de atención y capacidad resolutiva",
+      "Preferencia del director",
+      "Redes sociales",
+      "Antigüedad del edificio"
+    ],
+    "answer": 0,
+    "explanation": "La categorización organiza establecimientos según nivel de atención y capacidad resolutiva."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Referencia",
+    "question": "Derivar un paciente porque necesita una capacidad que el establecimiento no posee es:",
+    "options": [
+      "Referencia",
+      "Contrarreferencia",
+      "Alta voluntaria",
+      "Auditoría"
+    ],
+    "answer": 0,
+    "explanation": "La referencia articula con un establecimiento que dispone de la capacidad requerida."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Contrarreferencia",
+    "question": "El paciente retorna al establecimiento de origen tras atención especializada con indicaciones. Es:",
+    "options": [
+      "Contrarreferencia",
+      "Referencia",
+      "Admisión",
+      "Triaje"
+    ],
+    "answer": 0,
+    "explanation": "La contrarreferencia facilita continuidad del cuidado."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Historia clínica",
+    "question": "La historia clínica debe contener información:",
+    "options": [
+      "Veraz, legible, completa, oportuna y confidencial",
+      "Incompleta",
+      "Modificada para ocultar errores",
+      "Compartida libremente"
+    ],
+    "answer": 0,
+    "explanation": "Es un documento asistencial y legal que debe ser íntegro y confidencial."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Registro",
+    "question": "Una anotación clínica debe realizarse:",
+    "options": [
+      "Oportunamente, identificando al profesional y con datos objetivos",
+      "Al final del mes de memoria",
+      "Sin fecha",
+      "Con abreviaturas no autorizadas"
+    ],
+    "answer": 0,
+    "explanation": "El registro debe ser oportuno, claro, objetivo e identificable."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Calidad",
+    "question": "La mejora continua implica:",
+    "options": [
+      "Medir procesos, analizar brechas e implementar mejoras",
+      "Una campaña aislada",
+      "Evitar indicadores",
+      "Sancionar sin investigar"
+    ],
+    "answer": 0,
+    "explanation": "La mejora continua utiliza medición y acciones correctivas o preventivas."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Seguridad",
+    "question": "La notificación de incidentes busca principalmente:",
+    "options": [
+      "Aprender y reducir riesgos del sistema",
+      "Buscar culpables como único fin",
+      "Ocultar problemas",
+      "Evitar cambios"
+    ],
+    "answer": 0,
+    "explanation": "La notificación permite aprender y prevenir recurrencias."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Auditoría",
+    "question": "La auditoría de historias clínicas evalúa:",
+    "options": [
+      "Calidad del registro y cumplimiento de criterios",
+      "Personalidad del paciente",
+      "Solo costos",
+      "Publicidad"
+    ],
+    "answer": 0,
+    "explanation": "La auditoría verifica estándares y calidad de documentación."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Logística",
+    "question": "El control de stock de medicamentos permite:",
+    "options": [
+      "Evitar desabastecimiento y vencimientos",
+      "Aumentar pérdidas",
+      "Eliminar inventarios",
+      "Comprar sin planificación"
+    ],
+    "answer": 0,
+    "explanation": "La gestión de existencias busca disponibilidad y control de vencimientos."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Almacenamiento",
+    "question": "El almacenamiento debe respetar:",
+    "options": [
+      "Condiciones del fabricante y rotación FEFO cuando corresponda",
+      "Exposición al sol",
+      "Mezcla sin identificación",
+      "Ignorar vencimientos"
+    ],
+    "answer": 0,
+    "explanation": "Se respetan condiciones de conservación y se priorizan productos que vencen primero."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Recursos humanos",
+    "question": "La planificación de personal debe considerar:",
+    "options": [
+      "Carga de trabajo, cartera de servicios y competencias",
+      "Solo antigüedad",
+      "Preferencias del jefe",
+      "Número de escritorios"
+    ],
+    "answer": 0,
+    "explanation": "La dotación responde a demanda, prestaciones y competencias."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Telesalud",
+    "question": "La prestación de servicios a distancia mediante TIC corresponde a:",
+    "options": [
+      "Telesalud",
+      "Hospitalización",
+      "Auditoría",
+      "Referencia física"
+    ],
+    "answer": 0,
+    "explanation": "La telesalud usa TIC para facilitar prestaciones y coordinación a distancia."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Aseguramiento",
+    "question": "El Aseguramiento Universal en Salud busca:",
+    "options": [
+      "Facilitar acceso a prestaciones según cobertura",
+      "Eliminar APS",
+      "Reemplazar vigilancia",
+      "Limitar prevención"
+    ],
+    "answer": 0,
+    "explanation": "El AUS busca garantizar acceso mediante mecanismos de aseguramiento."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Redes",
+    "question": "Las Redes Integradas de Salud buscan:",
+    "options": [
+      "Articular servicios para continuidad e integralidad",
+      "Separar establecimientos",
+      "Concentrar toda atención en hospitales",
+      "Eliminar referencia"
+    ],
+    "answer": 0,
+    "explanation": "Las redes articulan establecimientos y servicios para responder a la población."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Cartera",
+    "question": "La cartera de servicios define:",
+    "options": [
+      "Prestaciones que ofrece según capacidad y categoría",
+      "Horario del director",
+      "Lista de morosos",
+      "Presupuesto familiar"
+    ],
+    "answer": 0,
+    "explanation": "La cartera especifica prestaciones según capacidad del establecimiento."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Admisión",
+    "question": "El proceso de admisión facilita:",
+    "options": [
+      "Identificación, orientación y acceso ordenado",
+      "Rechazo automático",
+      "Duplicación de historias",
+      "Atención sin registro"
+    ],
+    "answer": 0,
+    "explanation": "La admisión organiza el ingreso y facilita acceso y continuidad."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Indicadores",
+    "question": "El tiempo de espera en consulta externa evalúa:",
+    "options": [
+      "Oportunidad de atención",
+      "Mortalidad neonatal exclusivamente",
+      "Prevalencia de anemia",
+      "Cobertura de vacunación"
+    ],
+    "answer": 0,
+    "explanation": "Es un indicador de oportunidad y accesibilidad."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Clima",
+    "question": "La percepción compartida del personal sobre el ambiente laboral se relaciona con:",
+    "options": [
+      "Clima organizacional",
+      "Categorización",
+      "Prevalencia",
+      "Tasa de ataque"
+    ],
+    "answer": 0,
+    "explanation": "El clima refleja percepciones sobre relaciones, liderazgo y condiciones laborales."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Mantenimiento",
+    "question": "El mantenimiento preventivo busca:",
+    "options": [
+      "Reducir fallas y asegurar funcionamiento seguro",
+      "Esperar la avería",
+      "Evitar registros",
+      "Usar equipos fuera de especificación"
+    ],
+    "answer": 0,
+    "explanation": "El mantenimiento preventivo reduce fallas y favorece funcionamiento seguro."
+  },
+  {
+    "block": "Gestión de Servicios de Salud",
+    "topic": "Planificación",
+    "question": "Un plan operativo organiza:",
+    "options": [
+      "Actividades, metas, responsables y recursos de un periodo",
+      "Solo opiniones",
+      "Historias clínicas",
+      "Resultados individuales"
+    ],
+    "answer": 0,
+    "explanation": "La planificación operativa traduce objetivos en actividades, metas, responsables y recursos."
+  }
+]
